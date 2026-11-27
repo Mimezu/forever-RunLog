@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cff8fc6ffRun|rLog
+## Notes: Combat log on in dungeons and raids, off outside.
+## Author: Mimezu
+## Version: 0.1.0
+## SavedVariables: RunLogDB
+## Category: Combat
+
+Core.lua
